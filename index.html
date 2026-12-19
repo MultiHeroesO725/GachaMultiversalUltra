@@ -451,9 +451,15 @@
                         <h2 id="modal-name" class="text-xl sm:text-2xl font-display font-black italic uppercase text-white break-words">NOMBRE</h2>
                     </div>
                     
-                    <div id="modal-obten-container">
-                        <p class="text-xs text-slate-500 uppercase font-bold mb-1 font-mono">OBTENCIÓN</p>
-                        <p id="modal-chapter" class="text-white font-medium">Capítulo 1</p>
+                    <div id="modal-obten-container" class="grid grid-cols-2 gap-4">
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold mb-1 font-mono">OBTENCIÓN</p>
+                            <p id="modal-chapter" class="text-white font-medium">Capítulo 1</p>
+                        </div>
+                        <div id="modal-universe-container">
+                            <p class="text-xs text-slate-500 uppercase font-bold mb-1 font-mono">UNIVERSO</p>
+                            <p id="modal-universe" class="text-white font-medium">Desconocido</p>
+                        </div>
                     </div>
                 
                     <div>
@@ -479,10 +485,6 @@
                 
                         </div>
                     </div>
-                
-                    <p id="modal-desc" class="text-slate-300 text-sm italic pt-2 border-t border-slate-800/50 hidden">
-                        Descripción...
-                    </p>
                 </div>
             </div>
         </div>
@@ -519,46 +521,46 @@
         };
 
         // --- DATOS: LUCHADORES ---
-        // { name: "Nombre", chapter: "Capítulo -", description: "", image: "img/archivo.png", logo: "img/logo.png" },
+        // { name: "Nombre", chapter: "Capítulo -", universe: "", image: "img/archivo.png", logo: "img/logo.png" },
         
         const CHARACTERS = [
-            { name: "Martina", chapter: "Capítulo 1", description: "", image: "img/mrt.png", logo: "img/logoER.png" },
-            { name: "Fafa", chapter: "Capítulo 1", description: "", image: "img/ff.png", logo: "img/logoFE.png" },
-            { name: "Amelia", chapter: "Capítulo 1", description: "", image: "img/aml.png", logo: "img/logoFE.png" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "Hori", chapter: "Capítulo 1", description: "", image: "img/hori.png", logo: "img/logoFP.png" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "Hornet", chapter: "Capítulo 1", description: "", image: "img/hornet.png", logo: "img/logoHKS.png" },
-            { name: "Santigamer586", chapter: "Capítulo 1", description: "", image: "img/586.png", logo: "img/logo586.png" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
-            { name: "", chapter: "Capítulo 1", description: "", image: "img/.png", logo: "" },
+            { name: "Martina", chapter: "Capítulo 1", universe: "U-180423", image: "img/mrt.png", logo: "img/logoER.png" },
+            { name: "Andrea", chapter: "Capítulo 1", universe: "U-180423", image: "img/adr.png", logo: "img/logoER.png" },
+            { name: "Javiera", chapter: "Capítulo 1", universe: "U-180423", image: "img/javi.png", logo: "img/logoST.png" },
+            { name: "Fafa", chapter: "Capítulo 1", universe: "GC", image: "img/ff.png", logo: "img/logoFE.png" },
+            { name: "Amelia", chapter: "Capítulo 1", universe: "GC", image: "img/aml.png", logo: "img/logoFE.png" },
+            { name: "Cameron", chapter: "Capítulo 1", universe: "GC", image: "img/cmr.png", logo: "img/logoFE.png" },
+            { name: "Takako", chapter: "Capítulo 1", universe: "Z-516", image: "img/tkk.png", logo: "img/logo.png" },
+            { name: "Hori", chapter: "Capítulo 1", universe: "FZx1904A", image: "img/hori.png", logo: "img/logoFP.png" },
+            { name: "Rebecca", chapter: "Capítulo 1", universe: "FZx1904A", image: "img/rbc.png", logo: "img/logoFP.png" },
+            { name: "Ann", chapter: "Capítulo 1", universe: "FZx1904A", image: "img/ann.png", logo: "img/logoFP.png" },
+            { name: "Yulia", chapter: "Capítulo 1", universe: "FZx1904A", image: "img/yul.png", logo: "img/logoFP.png" },
+            { name: "Hornet", chapter: "Capítulo 1", universe: "H-603", image: "img/hornet.png", logo: "img/logoHKS.png" },
+            { name: "Santigamer586", chapter: "Capítulo 1", universe: "SG586", image: "img/586.png", logo: "img/logo586.png" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
+            { name: "", chapter: "Capítulo 1", universe: "", image: "img/.png", logo: "" },
         ];
 
         // --- DATOS: HYPER FORMAS ---
-        // { name: "Hyper Nombre", chapter: "Nombre de Gema", description: "", image: "img/h.png", logo: "img/gem.png" },
+        // { name: "Hyper Nombre", chapter: "Nombre de Gema", universe: "", image: "img/h.png", logo: "img/gem.png" },
         
         const HYPER_FORMS = [
-            /*{ name: "Hyper Martina", chapter: "Martinalitia", description: "", image: "img/h002.png", logo: "img/gem002.png" },
-            { name: "Hyper Saya", chapter: "Sayalitia", description: "", image: "img/h003.png", logo: "img/gem003.png" },
-            { name: "Hyper Sacne", chapter: "Sacnelitia", description: "", image: "img/h007.png", logo: "img/gem007.png" },
-            { name: "Hyper Fafa", chapter: "Fafalitia", description: "", image: "img/h010.png", logo: "img/gem010.png" },
-            { name: "Hyper Natzu <span class='font-serif italic normal-case text-2xl text-yellow-300 drop-shadow-[0_0_10px_rgba(253,224,71,1)]'>α</span>", chapter: "Natzulitia α", description: "", image: "img/h024a.png", logo: "img/gem024a.png" },
-            { name: "Hyper Natzu <span class='font-serif italic normal-case text-lg text-cyan-300 drop-shadow-[0_0_10px_rgba(103,232,249,1)]'>β</span>", chapter: "Natzulitia β", description: "", image: "img/h024b.png", logo: "img/gem024b.png" },
-            { name: "Hyper Mouse", chapter: "Mouselitia", description: "", image: "img/h025.png", logo: "img/gem025.png" },
-            { name: "Hyper Alex", chapter: "Alexlitia", description: "", image: "img/h050.png", logo: "img/gem050.png" },
-            { name: "Hyper Sebastián", chapter: "Sebastialitia", description: "", image: "img/h059.png", logo: "img/gem059.png" },
-            { name: "Hyper Joriel", chapter: "Jorielitia", description: "", image: "img/h093.png", logo: "img/gem093.png" },
-            { name: "Hyper Vía", chapter: "Víalitia", description: "", image: "img/h125.png", logo: "img/gem125.png" }*/
+            /*{ name: "Hyper Martina", chapter: "Martinalitia", universe: "", image: "img/h002.png", logo: "img/gem002.png" },
+            { name: "Hyper Saya", chapter: "Sayalitia", universe: "", image: "img/h003.png", logo: "img/gem003.png" },
+            { name: "Hyper Sacne", chapter: "Sacnelitia", universe: "", image: "img/h007.png", logo: "img/gem007.png" },
+            { name: "Hyper Fafa", chapter: "Fafalitia", universe: "", image: "img/h010.png", logo: "img/gem010.png" },
+            { name: "Hyper Natzu <span class='font-serif italic normal-case text-2xl text-yellow-300 drop-shadow-[0_0_10px_rgba(253,224,71,1)]'>α</span>", chapter: "Natzulitia α", universe: "", image: "img/h024a.png", logo: "img/gem024a.png" },
+            { name: "Hyper Natzu <span class='font-serif italic normal-case text-lg text-cyan-300 drop-shadow-[0_0_10px_rgba(103,232,249,1)]'>β</span>", chapter: "Natzulitia β", universe: "", image: "img/h024b.png", logo: "img/gem024b.png" },
+            { name: "Hyper Mouse", chapter: "Mouselitia", universe: "", image: "img/h025.png", logo: "img/gem025.png" },
+            { name: "Hyper Alex", chapter: "Alexlitia", universe: "", image: "img/h050.png", logo: "img/gem050.png" },
+            { name: "Hyper Sebastián", chapter: "Sebastialitia", universe: "", image: "img/h059.png", logo: "img/gem059.png" },
+            { name: "Hyper Joriel", chapter: "Jorielitia", universe: "", image: "img/h093.png", logo: "img/gem093.png" },
+            { name: "Hyper Vía", chapter: "Víalitia", universe: "", image: "img/h125.png", logo: "img/gem125.png" }*/
         ];
 
         document.addEventListener('DOMContentLoaded', () => {
@@ -742,14 +744,14 @@
             const tag = document.getElementById('modal-tag');
             const glow = document.getElementById('modal-glow');
             const name = document.getElementById('modal-name');
-            const desc = document.getElementById('modal-desc');
             const label = document.getElementById('modal-img-label');
             const realImg = document.getElementById('modal-image-real');
             const placeholderContainer = document.getElementById('modal-placeholder-container');
 
             // Nuevos elementos referenciados
-            const obtenContainer = document.getElementById('modal-obten-container'); // Contenedor Obtención
+            const obtenContainer = document.getElementById('modal-obten-container'); // Contenedor Obtención y Universo
             const chapterText = document.getElementById('modal-chapter'); // Texto del capítulo
+            const universeText = document.getElementById('modal-universe'); // Texto del universo
             
             const originLabel = document.getElementById('modal-origin-label');
             const logoContainer = document.getElementById('modal-logo-container');
@@ -776,13 +778,6 @@
 
             // --- 2. DATOS GENERALES ---
             name.innerHTML = item.name; 
-            if (item.description && item.description.trim() !== "") {
-                desc.textContent = item.description;
-                desc.classList.remove('hidden');
-            } else {
-                desc.textContent = "";
-                desc.classList.add('hidden');
-            }
             label.innerHTML = item.name; 
             tag.textContent = isHyper ? 'FORMA HYPER' : 'LUCHADOR';
 
@@ -828,9 +823,10 @@
             } else {
                 // >>> CASO NORMAL <<<
 
-                // 1. Mostrar y configurar sección Obtención
+                // 1. Mostrar y configurar sección Obtención y Universo
                 obtenContainer.classList.remove('hidden');
                 chapterText.textContent = item.chapter || "Desconocido";
+                universeText.textContent = (item.universe && item.universe.trim() !== "") ? item.universe : "Desconocido";
 
                 // 2. Configurar sección Logo Normal
                 originLabel.textContent = "ORIGEN / FRANQUICIA";
